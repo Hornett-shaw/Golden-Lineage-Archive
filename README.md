@@ -10,17 +10,17 @@ Each rune image contains hidden secrets, waiting to be uncovered by those worthy
 
 ## Contents
 
-| Rune | Demigod | Status |
-|------|---------|--------|
-| `godrick.png` | Godrick the Grafted | Great Rune |
-| `rennala.png` | Rennala, Queen of the Full Moon | Great Rune |
-| `radahn.png` | Starscourge Radahn | Great Rune |
-| `morgott.jpg` | Morgott, the Omen King | Great Rune |
-| `rykard.png` | Rykard, Lord of Blasphemy | Great Rune |
-| `mohg.png` | Mohg, Lord of Blood | Great Rune |
-| `malenia.png` | Malenia, Blade of Miquella | Great Rune |
-| `miquella.jpg` | Miquella the Unalloyed | Great Rune |
-| `godwyn.png` | Godwyn the Golden | ??? |
+| Rune | Demigod |
+|------|---------|
+| `godrick.png` | Godrick the Grafted |
+| `rennala.png` | Rennala, Queen of the Full Moon |
+| `radahn.png` | Starscourge Radahn |
+| `morgott.jpg` | Morgott, the Omen King |
+| `rykard.png` | Rykard, Lord of Blasphemy |
+| `mohg.png` | Mohg, Lord of Blood | 
+| `malenia.png` | Malenia, Blade of Miquella |
+| `miquella.jpg` | Miquella the Unalloyed |
+| `godwyn.png` | Godwyn the Golden |
 
 ## The Chessboard
 
@@ -29,7 +29,3 @@ A mysterious artifact lies sealed within `CHESSBOARD.zip`. Perhaps the runes the
 ---
 
 *"Rise, Tarnished. Claim the Great Runes. Become Elden Lord."*
-
-## License
-
-This is a CTF challenge artifact. For educational purposes only.
